@@ -1,0 +1,89 @@
+广东高考英语听说模拟卷（第4套 A+B+C）
+
+==================================================
+
+Part A 模仿朗读（练习篇，20分）
+题材：人与自然 | 词数：106 词 | 朗读时长：约55-60秒（句间停顿）
+
+Every autumn, thousands of migratory birds fly a long way to spend the winter in our city's wetland park. They rest on the shallow water, feed on small fish, and fill the sky with calls at sunrise. A few years ago, however, pollution and noise drove many of them away. To welcome them back, the city cleaned the water, planted more reeds, and limited visitors in sensitive areas. Last winter, more than eighty kinds of birds were recorded here, the highest number in ten years. Protecting a wetland is not only about saving birds. It is about keeping a home that humans and nature can share.
+
+生词提示：migratory 迁徙的；wetland 湿地；shallow 浅的；pollution 污染；reeds 芦苇；sensitive 敏感的
+
+==================================================
+
+Part B 角色扮演（练习篇，16分）
+录音：B-audio/ 文件夹（语境对话1个、三问回答3个、五答提问5个，均为独立音频）
+
+【角色任务】你是校报记者 Mary，刚采访完市图书馆王先生，了解图书馆夜间开放服务。听完对话后，根据中文提示用英语向王先生提出3个问题，然后回答计算机提出的5个问题。
+
+【三问·中文提示】（每题20秒准备、10秒录音）
+1. 夜间开放时可以借几本书？
+2. 图书馆晚上有工作人员帮忙找书吗？
+3. 小学生晚上可以独自来图书馆吗？
+
+【三问·参考问法】
+1. How many books can readers borrow during the night opening?
+2. Are there staff members to help readers find books at night?
+3. Can primary school students come to the library alone at night?
+
+【三问·计算机回答原文】
+1. Readers can borrow up to five books at a time, the same as during the day, and keep them for thirty days.
+2. Yes. Two librarians work every evening, and they are happy to help readers find books or use the computers.
+3. Children under twelve should come with a parent, so that they can read safely and go home together.
+
+【五答·问题】（每题10秒准备、10秒录音）
+1. Until what time does the library stay open now?
+2. Why did the library decide to open at night?
+3. How many readers come in the evening?
+4. What services are available at night?
+5. When do readers need to book a seat in advance?
+
+【五答·参考答案】
+1. Until ten o'clock every night, including weekends.
+2. Because many students and office workers had no time to read during the day.
+3. About three hundred people every night.
+4. Borrowing and returning books, using computers, and free reading clubs on Friday evenings.
+5. On weekends, because the seats fill up quickly.
+
+【对话原文】
+Mary: Good evening, Mr. Wang. I'm Mary, a reporter from our school newspaper. Thank you for telling me about the city library's new night opening service.
+MrWang: You're welcome, Mary. Since last month, our library stays open until ten o'clock every night, including weekends.
+Mary: Why did the library decide to open at night?
+MrWang: Many students and office workers told us they had no time to read during the day. Night opening gives them a quiet place after school or work.
+Mary: How many readers come in the evening?
+MrWang: About three hundred people every night. Most of them are high school students preparing for exams and young parents reading with their children.
+Mary: What services are available at night?
+MrWang: Readers can borrow and return books, use the computers, and join free reading clubs on Friday evenings.
+Mary: Do readers need to book a seat in advance?
+MrWang: On weekdays, no. But on weekends the seats fill up quickly, so we suggest booking on our app one day ahead.
+Mary: What is the most popular area in the evening?
+MrWang: The self-study room on the second floor. It is quiet, bright, and close to the reference books that students need most.
+Mary: Thank you very much, Mr. Wang. I'm sure many of our readers will enjoy reading here at night.
+MrWang: I hope so. A library that lights up at night can light up people's lives too.
+
+==================================================
+
+Part C 故事复述（练习篇，24分）
+录音：C-audio.mp3（女声独白）
+流程：录音播放两遍，准备1分钟后用自己的语言复述，尽量涵盖信息点。
+
+【关键词】Chen Jie; invention; elderly neighbours; medicine box; community
+
+【原文】
+Chen Jie, a fifteen-year-old boy, lived in an old neighbourhood where many elderly people lived alone. One evening, he saw Grandma Liu searching her drawer again and again. She had forgotten whether she had taken her medicine that day. Chen Jie went home thinking: could a small machine remind old people to take their medicine on time?
+For the next two months, he spent his weekends in the school laboratory. He put a timer, a light and a speaker into a plastic box. At the set time, the box would ring, flash its light, and say in a gentle voice, "Time for your medicine." If the box was not opened in ten minutes, it would send a message to a family member's phone.
+Chen Jie gave the first boxes to ten elderly neighbours for free. Grandma Liu smiled and said she no longer worried about forgetting. Soon, the community centre helped him make more boxes, and his classmates joined in to teach old people how to use them.
+Last year, Chen Jie's invention won a prize at a national science competition. He said, "Invention does not have to change the world. Sometimes, it only needs to help the people next door."
+
+【信息点清单】（复述时尽量覆盖）
+1. 背景：Chen Jie, fifteen, old neighbourhood, many elderly living alone
+2. 触发事件：Grandma Liu forgot whether she had taken her medicine
+3. 他的想法：a machine to remind old people to take medicine on time
+4. 制作：two months in school lab; timer, light, speaker in a plastic box
+5. 功能：rings, flashes, speaks; sends a message if not opened in ten minutes
+6. 推广：gave boxes free to ten neighbours; community centre and classmates helped
+7. 成果：won a prize at a national science competition
+8. 他的话："Invention only needs to help the people next door."
+
+【参考复述】
+Chen Jie was a fifteen-year-old boy living in an old neighbourhood with many elderly people living alone. One evening, he saw Grandma Liu searching her drawer because she had forgotten whether she had taken her medicine. He wondered if a small machine could remind old people to take medicine on time. For two months, he worked in the school laboratory and built a box with a timer, a light and a speaker. At the set time, it rings, flashes and says, "Time for your medicine." If it is not opened in ten minutes, it sends a message to a family member. He gave the first boxes free to ten neighbours, and later the community centre and his classmates helped make and teach more. His invention won a national prize. As he said, invention only needs to help the people next door.
