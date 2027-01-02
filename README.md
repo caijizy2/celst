@@ -3,22 +3,23 @@
 > 覆盖 **网页端**、**手机端（拾声 VoxReel v3.0 · Android）**、**电脑端（拾音听说 Shiyin CELST v2.0 · Windows / Linux）** 与 **CELST V2 真题/模拟题音视频媒体库**。
 >
 > 在线网页端：<https://cai-ji.tk/celst/>  
-> 最新客户端下载：[Releases · `app-v2.0.0`](https://github.com/caijizy2/celst/releases/tag/app-v2.0.0)
+> 最新版本发布页：[Release `app-v2.0.0`](https://github.com/caijizy2/celst/releases/tag/app-v2.0.0)
 
 ---
 
 ## 客户端下载（v2.0 · 适配 CELST Web V2）
 
-| 平台 | 文件名 | 说明 |
-| --- | --- | --- |
-| **Android 手机端（推荐）** | [`VoxReel_v3.0.0_CELST_V2_Android_arm64.apk`](https://github.com/caijizy2/celst/releases/download/app-v2.0.0/VoxReel_v3.0.0_CELST_V2_Android_arm64.apk) | 主流 64 位安卓手机专用（~21 MB，`arm64-v8a`） |
-| **Android 通用版** | [`VoxReel_v3.0.0_CELST_V2_Android.apk`](https://github.com/caijizy2/celst/releases/download/app-v2.0.0/VoxReel_v3.0.0_CELST_V2_Android.apk) | 全架构通用（~57 MB，`arm64-v8a` / `armeabi-v7a` / `x86_64`） |
-| **Windows 电脑端（推荐）** | [`ShiyinCELST_2.0.0_x64-setup.exe`](https://github.com/caijizy2/celst/releases/download/app-v2.0.0/ShiyinCELST_2.0.0_x64-setup.exe) | Windows 10/11 x64 简体中文安装程序（当前用户安装，无需管理员权限） |
-| **Windows 免安装绿色版** | [`ShiyinCELST_2.0.0_x64_portable.exe`](https://github.com/caijizy2/celst/releases/download/app-v2.0.0/ShiyinCELST_2.0.0_x64_portable.exe) | 单文件直开；同目录新建空文件 `portable.flag` 即可开启 U 盘便携模式 |
-| **Linux 电脑端** | [`ShiyinCELST_2.0.0_amd64.deb`](https://github.com/caijizy2/celst/releases/download/app-v2.0.0/ShiyinCELST_2.0.0_amd64.deb) | Ubuntu / Debian x64 安装包（依赖 `libwebkit2gtk-4.1-0`、`libgtk-3-0`） |
-| **源码包** | [`voxreel_v3_celst_v2_miuix.zip`](https://github.com/caijizy2/celst/releases/download/app-v2.0.0/voxreel_v3_celst_v2_miuix.zip) / [`shiyin-celst-desktop_v2_miuix.zip`](https://github.com/caijizy2/celst/releases/download/app-v2.0.0/shiyin-celst-desktop_v2_miuix.zip) | Flutter 手机端与 Tauri 2 电脑端完整源码 |
+| 平台 | 文件 | GitHub 直链 | 国内加速镜像 | 说明 |
+| --- | --- | --- | --- | --- |
+| **Android 手机端（推荐）** | `VoxReel_v3.0.0_CELST_V2_Android_arm64.apk` | [下载 (21 MB)](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/VoxReel_v3.0.0_CELST_V2_Android_arm64.apk) | [国内镜像](https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/caijizy2/celst/app-releases/app-v2.0.0/VoxReel_v3.0.0_CELST_V2_Android_arm64.apk) | 主流 64 位安卓手机专用（`arm64-v8a`） |
+| **Android 32 位老机型** | `VoxReel_v3.0.0_CELST_V2_Android_armeabi-v7a.apk` | [下载 (20 MB)](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/VoxReel_v3.0.0_CELST_V2_Android_armeabi-v7a.apk) | [国内镜像](https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/caijizy2/celst/app-releases/app-v2.0.0/VoxReel_v3.0.0_CELST_V2_Android_armeabi-v7a.apk) | 32 位 ARM 安卓设备（`armeabi-v7a`） |
+| **Windows 电脑端（推荐）** | `ShiyinCELST_2.0.0_x64-setup.exe` | [下载 (2.3 MB)](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/ShiyinCELST_2.0.0_x64-setup.exe) | [国内镜像](https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/caijizy2/celst/app-releases/app-v2.0.0/ShiyinCELST_2.0.0_x64-setup.exe) | Windows 10/11 x64 中文安装程序（当前用户安装，无需管理员权限） |
+| **Windows 绿色免安装版** | `ShiyinCELST_2.0.0_x64_portable.exe` | [下载 (5.1 MB)](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/ShiyinCELST_2.0.0_x64_portable.exe) | [国内镜像](https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/caijizy2/celst/app-releases/app-v2.0.0/ShiyinCELST_2.0.0_x64_portable.exe) | 单文件直开；同目录新建空文件 `portable.flag` 启用 U 盘便携模式 |
+| **Linux 电脑端** | `ShiyinCELST_2.0.0_amd64.deb` | [下载 (2.9 MB)](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/ShiyinCELST_2.0.0_amd64.deb) | [国内镜像](https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/caijizy2/celst/app-releases/app-v2.0.0/ShiyinCELST_2.0.0_amd64.deb) | Ubuntu / Debian x64 安装包（依赖 `libwebkit2gtk-4.1-0`、`libgtk-3-0`） |
+| **手机端源码包** | `voxreel_v3_celst_v2_miuix.zip` | [下载 (0.85 MB)](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/voxreel_v3_celst_v2_miuix.zip) | [国内镜像](https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/caijizy2/celst/app-releases/app-v2.0.0/voxreel_v3_celst_v2_miuix.zip) | Flutter 完整工程源码 |
+| **电脑端源码包** | `shiyin-celst-desktop_v2_miuix.zip` | [下载 (1.07 MB)](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/shiyin-celst-desktop_v2_miuix.zip) | [国内镜像](https://edgeone.gh-proxy.com/https://raw.githubusercontent.com/caijizy2/celst/app-releases/app-v2.0.0/shiyin-celst-desktop_v2_miuix.zip) | Tauri 2 + React + Rust 完整工程源码 |
 
-> 完整校验值见 Release 附件 `SHA256SUMS.txt`。
+> 文件完整性校验：[`SHA256SUMS.txt`](https://github.com/caijizy2/celst/raw/app-releases/app-v2.0.0/SHA256SUMS.txt)
 
 ---
 
@@ -35,7 +36,7 @@
 
 ### 手机端 · 拾声（VoxReel v3.0）
 - **MIUIX / HyperOS 视觉体系**：原生 `flutter_miuix` 液态玻璃底栏、浅色 / OLED 深色自适应。
-- **四大模块**：题库练习与全真模考、口袋精听（锁屏/后台随身听）、错词闪卡巩固、个人档案与战绩海报导出。
+- **四大模块**：题库练习与全真模考、口袋精听（随身精听）、错词闪卡巩固、个人档案与战绩海报导出。
 
 ### 电脑端 · 拾音听说（Shiyin CELST v2.0）
 - **MIUIX / HyperOS 全新重做 UI**：精简文字密度，提供浅色（`#F7F7F7` / `#3482FF`）与 OLED 深色（`#000000` / `#277AF7`）双套主题。
@@ -73,3 +74,4 @@ npm run tauri:build  # 构建当前平台桌面安装包
 - `data/`：题库索引与辅助元数据
 - `听说/`：真题视频与原始媒体目录
 - **媒体 Releases**：历年真题视频包（`v2016` – `v2025`）及原创模拟卷媒体包（`mock-original`、`mock-solo`）
+- **`app-releases` 分支**：独立托管客户端安装包与源码压缩包（孤立分支，不影响 `main` 分支体积）
